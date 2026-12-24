@@ -1,2 +1,8 @@
 __pycache__/
 *.pyc
+
+# Python virtual environment
+.venv/
+
+# Pytest cache
+.pytest_cache/
